@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Álomutazás a Balkánra</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+      color: #343a40;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+
+      padding: 30px;
+      background-color: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #007bff;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: #495057;
+      margin-top: 10px;
+    }
+
+    .dates {
+      font-size: 1.2rem;
+      margin: 20px 0;
+      color: #6c757d;
+    }
+
+    .itinerary {
+      margin-top: 30px;
+      text-align: left;
+      position: relative;
+      padding-left: 30px;
+    }
+
+    .itinerary::before {
+      content: "";
+      position: absolute;
+      left: 12px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background-color: #dee2e6;
+      border-radius: 3px;
+    }
+
+    .itinerary h3 {
+      color: #17a2b8;
+      font-size: 1.3rem;
+      margin-bottom: 15px;
+    }
+
+    .itinerary ul {
+      list-style: none;
+      padding: 0;
+      font-size: 1.1rem;
+      margin: 0;
+    }
+
+    .itinerary li {
+      position: relative;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      background: #f8f9fa;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+
+    .itinerary li::before {
+      content: "●";
+      position: absolute;
+      left: -22px;
+      color: #17a2b8;
+      font-size: 1.2rem;
+    }
+
+    .itinerary li:hover {
+      background-color: #e9ecef;
+      transform: scale(1.02);
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+
+    .footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #adb5bd;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎉 Gratulálunk! 🎉</h1>
+    <h2>40. születésnapja alkalmából Ön nyert egy álomutazást!</h2>
+
+    <div class="dates">
+      <strong>Utazás időpontja:</strong><br>
+      2025. október 10. - 2025. október 21.
+    </div>
+
+    <div class="itinerary">
+      <h3>🗺️ Útvonal:</h3>
+      <ul>
+        <li>Sfântu Gheorghe, Románia 🇷🇴</li>
+        <li>Sofia, Bulgária 🇧🇬</li>
+        <li>Skopje, Észak-Macedónia 🇲🇰</li>
+        <li>Pristina, Koszovó 🇽🇰</li>
+        <li>Tirana, Albánia 🇦🇱</li>
+        <li>Podgorica, Montenegró 🇲🇪</li>
+        <li>Belgrád, Szerbia 🇷🇸</li>
+        <li>Vissza: Sfântu Gheorghe, Románia 🇷🇴</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      Készüljön fel egy felejthetetlen balkáni kalandra! ✨
+    </div>
+  </div>
+
+</body>
+</html>
